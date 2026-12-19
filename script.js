@@ -7,7 +7,7 @@ const WEDDING = {
     { name: "Wedding Muhurtham", date: "Monday · 8 February 2027", time: "5:30 AM – 7:00 AM", venue: "Arulmigu Sivan Thirukovil, Devarsolai, Gudalur" }
   ],
   // Add more image filenames here after placing them in the assets folder.
-  gallery: ["assets/gallery-1.png", "assets/gallery-2.png", "assets/gallery-3.png","assets/gallery-4.png"]
+  gallery: ["assets/gallery-1.png", "assets/gallery-2.png", "assets/gallery-3.png","assets/gallery-4.png","assets/gallery-5.png"]
 };
 
 const $ = (id) => document.getElementById(id);
